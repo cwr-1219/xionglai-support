@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="熊来 App 技术支持与常见问题">
+  <title>熊来 - 技术支持</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5f0;
+      --surface: #e9ebe3;
+      --text: #171914;
+      --muted: #5c6254;
+      --line: #cdd1c5;
+      --accent: #a8cc20;
+      --accent-text: #151a08;
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11130f;
+        --surface: #1b1e18;
+        --text: #eef1e8;
+        --muted: #aeb5a3;
+        --line: #353a30;
+        --accent: #b7dd2d;
+        --accent-text: #101407;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(760px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 64px 0 48px;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: end;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1, h2 { margin: 0; letter-spacing: -0.035em; }
+    h1 { font-size: clamp(42px, 10vw, 72px); line-height: 0.95; }
+    h2 { font-size: 24px; line-height: 1.2; }
+    p { margin: 10px 0 0; }
+
+    .intro {
+      max-width: 32rem;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .status {
+      padding: 10px 15px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-text);
+      font-size: 14px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .section {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr);
+      gap: 28px;
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section p { color: var(--muted); }
+
+    a {
+      color: inherit;
+      text-decoration-color: var(--accent);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    a:hover { color: var(--muted); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      main { width: min(100% - 32px, 760px); padding-top: 40px; }
+      header, .section { grid-template-columns: 1fr; }
+      header { align-items: start; }
+      .status { justify-self: start; }
+      .section { gap: 8px; }
+      footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>熊来</h1>
+        <p class="intro">一款轻量的个人娱乐 App。点击按钮即可播放本地趣味音频。</p>
+      </div>
+      <span class="status">技术支持</span>
+    </header>
+
+    <section class="section" aria-labelledby="help-title">
+      <h2 id="help-title">使用帮助</h2>
+      <div>
+        <p>打开 App 后，点击页面底部的“熊来一下”即可播放音频。播放期间可以点击按钮暂停，播放结束后可以再次播放。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="audio-title">
+      <h2 id="audio-title">没有声音</h2>
+      <div>
+        <p>请检查设备音量，并确认没有连接到其他蓝牙音频设备。随后重新打开 App 再试一次。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-title">
+      <h2 id="contact-title">联系支持</h2>
+      <div>
+        <p>如果问题仍未解决，请发送邮件至 <a href="mailto:2972306274@qq.com">2972306274@qq.com</a>，并说明设备型号和遇到的问题。</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Chen Wenrui</span>
+      <a href="privacy.html">隐私政策</a>
+    </footer>
+  </main>
+</body>
+</html>
